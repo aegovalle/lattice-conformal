@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.DS_Store
+*.pdf
+*.png
+*.svg
+*.eps
+*.out
+*.aux
+*.log
+.ipynb_checkpoints/
