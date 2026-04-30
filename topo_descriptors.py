@@ -31,7 +31,7 @@ from geometry import (phi, K_field,
                       R_in, R_out, THETA_MAX, H0, R0, L_XI, H_ETA,
                       N_XI, N_ETA, xi_arr, eta_arr)
 
-PYTHON = "C:/Users/aegovalle/AppData/Local/anaconda3/python.exe"
+
 
 # ─────────────────────────────────────────────────────────────────────────────
 # 1. NUMEROS DE BETTI  y  valores esperados
